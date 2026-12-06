@@ -5,7 +5,7 @@ I learn security hands-on by building things and breaking them. These repos show
 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/jamesmwood22/)
 
 
-## ⚠️ Vulnerability Management Projects
+### ⚠️ Vulnerability Management Projects
 
 - **[Vulnerability Management Program Implementation](https://github.com/jameswood-01/Vulnerability-Management/tree/main)**
 
